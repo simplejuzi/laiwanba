@@ -18,6 +18,22 @@
 | 大话骰 | 2+ | 每人 5 颗骰子，线下叫点，决定开或劈 | 发骰子、重摇、开/劈、斋飞数量统计 |
 | 炸金花 | 2+ | 每人 3 张牌，摊牌比大小 | 发牌、摊牌、自动判牌型和最大的人 |
 
+## 界面
+
+| 创建房间 | 六款游戏 |
+|---|---|
+| ![创建房间](docs/screenshots/lobby.jpg) | ![游戏列表](docs/screenshots/games.jpg) |
+
+| 头顶词 | 害你在心口难开 | 谁是卧底 |
+|---|---|---|
+| ![头顶词](docs/screenshots/headword.jpg) | ![害你](docs/screenshots/taboo.jpg) | ![谁是卧底](docs/screenshots/undercover.jpg) |
+
+| 水鱼（庄家开牌） | 大话骰（开/劈统计） | 炸金花（摊牌判定） |
+|---|---|---|
+| ![水鱼](docs/screenshots/shuiyu.jpg) | ![大话骰](docs/screenshots/dice.jpg) | ![炸金花](docs/screenshots/zjh.jpg) |
+
+![设置选择器](docs/screenshots/settings.jpg)
+
 ## 装 APK 怎么用
 
 1. 下载 `release/来玩吧-7.8.apk` 安装（允许安装未知来源）。
@@ -98,7 +114,7 @@ bash stop.sh           # 停止
 │       ├── Hub.java       房间与六款游戏的 Java 实现（与 server.js 逻辑对齐）
 │       ├── GameServer.java / GameService.java  内置服务器与前台服务
 │       └── MainActivity.java   WebView 壳与控制台
-├── docs/                  玩法与设计文档
+├── docs/                  玩法与设计文档与界面截图（screenshots/）
 ├── release/               打好的 APK
 ├── tools/                 词库生成、自检、流程测试
 ├── start.sh / stop.sh     网页版启停
