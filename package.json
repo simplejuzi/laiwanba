@@ -1,0 +1,16 @@
+{
+  "name": "toudingci",
+  "version": "1.0.0",
+  "private": true,
+  "description": "手机热点局域网猜词游戏《头顶词》",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:words": "node tools/build-words.js",
+    "check": "node tools/check.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.0"
+  }
+}

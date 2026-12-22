@@ -1,0 +1,7 @@
+node_modules/
+android/.build/
+android/debug.keystore
+preview/
+*.log
+.DS_Store
+server.log

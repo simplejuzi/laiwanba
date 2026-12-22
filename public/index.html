@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070d1c">
+  <title>来玩吧</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="4.2" y="10.3" width="15.6" height="10.4" rx="3.3" />
+      <path d="M8 10.3V7.8a4 4 0 0 1 8 0v2.5" />
+      <circle cx="12" cy="15.5" r="1.15" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24">
+      <path d="M2.7 12S6.2 5.9 12 5.9 21.3 12 21.3 12 17.8 18.1 12 18.1 2.7 12 2.7 12Z" />
+      <circle cx="12" cy="12" r="2.85" />
+    </symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24">
+      <path d="M4.3 5.6 19.7 19" />
+      <path d="M9.6 6.4A9.9 9.9 0 0 1 12 6.2c5.8 0 9.3 6.1 9.3 6.1a17 17 0 0 1-2.9 3.5" />
+      <path d="M6.4 8.1A17.2 17.2 0 0 0 2.7 12.3s3.5 6.1 9.3 6.1a9 9 0 0 0 3.6-.75" />
+      <path d="M10.2 10.5a2.6 2.6 0 0 0 3.5 3.6" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="m8.3 12.3 2.5 2.5 4.9-5.3" />
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="3.9" />
+      <path d="M12 2.7v2.1M12 19.2v2.1M2.7 12h2.1M19.2 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5" />
+    </symbol>
+    <symbol id="i-send" viewBox="0 0 24 24">
+      <path d="M4.2 11.6 20 4.2l-7.5 15.6-1.9-6.4-6.4-1.8Z" />
+      <path d="M10.6 13.2 20 4.2" />
+    </symbol>
+    <symbol id="i-next" viewBox="0 0 24 24">
+      <path d="M5 6.4 11.4 12 5 17.6" />
+      <path d="M12.8 6.4 19.2 12l-6.4 5.6" />
+    </symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24">
+      <path d="M5.8 20.2V3.9" />
+      <path d="M5.8 5.1h12.4l-2.2 4.6 2.2 4.6H5.8" />
+    </symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24">
+      <path d="M3.6 8.4 7.8 12l4.2-6 4.2 6 4.2-3.6-1.8 9.2H5.4L3.6 8.4Z" />
+      <path d="M5.4 20.2h13.2" />
+    </symbol>
+    <symbol id="i-wifi-off" viewBox="0 0 24 24">
+      <path d="M3.4 4.6 20.6 19.4" />
+      <path d="M8.6 13.2a6 6 0 0 1 3.4-1.3" />
+      <path d="M4.6 9.4a12 12 0 0 1 5-2.6" />
+      <path d="M14.8 7.2a12 12 0 0 1 4.6 2.2" />
+      <circle cx="12" cy="17.6" r="1.2" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-hourglass" viewBox="0 0 24 24">
+      <path d="M6.6 3.8h10.8M6.6 20.2h10.8" />
+      <path d="M8 3.8v3.1l4 5.1-4 5.1v3.1" />
+      <path d="M16 3.8v3.1l-4 5.1 4 5.1v3.1" />
+    </symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24">
+      <path d="M19.4 12a7.4 7.4 0 1 1-2.3-5.3" />
+      <path d="M19.9 4.6v4.2h-4.2" />
+    </symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24">
+      <rect x="3.6" y="3.6" width="6.4" height="6.4" rx="1.6" />
+      <rect x="14" y="3.6" width="6.4" height="6.4" rx="1.6" />
+      <rect x="3.6" y="14" width="6.4" height="6.4" rx="1.6" />
+      <path d="M14 14h2.6M14 20.4h6.4M20.4 14v6.4" />
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <circle cx="9.2" cy="8.4" r="3.4" />
+      <path d="M3.4 19.4a5.9 5.9 0 0 1 11.6 0" />
+      <path d="M16.2 5.6a3.4 3.4 0 0 1 0 6.5" />
+      <path d="M17.6 14.4a5.9 5.9 0 0 1 3 5" />
+    </symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24">
+      <path d="M7.6 3.8h8.8v5.4a4.4 4.4 0 0 1-8.8 0V3.8Z" />
+      <path d="M7.6 5.6H4.4v1.6a3.2 3.2 0 0 0 3.2 3.2" />
+      <path d="M16.4 5.6h3.2v1.6a3.2 3.2 0 0 1-3.2 3.2" />
+      <path d="M12 13.6v4M8.4 20.2h7.2" />
+    </symbol>
+    <symbol id="i-x" viewBox="0 0 24 24">
+      <path d="M6.2 6.2 17.8 17.8M17.8 6.2 6.2 17.8" />
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M4.6 12h14.2" />
+      <path d="M13.4 6.6 18.8 12l-5.4 5.4" />
+    </symbol>
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="M4.4 10.6 12 4l7.6 6.6V20H4.4v-9.4Z" />
+      <path d="M9.6 20v-5.4h4.8V20" />
+    </symbol>
+    <symbol id="i-play" viewBox="0 0 24 24">
+      <path d="M8.2 5.4 18.4 12 8.2 18.6V5.4Z" />
+    </symbol>
+    <symbol id="i-key" viewBox="0 0 24 24">
+      <circle cx="8.2" cy="15.8" r="4.2" />
+      <path d="m11.2 12.8 8-8" />
+      <path d="m16.6 7.4 2.2 2.2" />
+      <path d="m14.4 9.6 2 2" />
+    </symbol>
+    <symbol id="i-hat" viewBox="0 0 24 24">
+      <path d="M3.6 15.6c2.4-1.3 5.2-2 8.4-2s6 .7 8.4 2" />
+      <path d="M6.2 14.2c0-3.2 2.6-6.2 5.8-6.2s5.8 3 5.8 6.2" />
+      <path d="M3.6 15.6c0 1.4 3.7 2.6 8.4 2.6s8.4-1.2 8.4-2.6" />
+    </symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.4" />
+      <path d="M6.1 17.9 17.9 6.1" />
+    </symbol>
+    <symbol id="i-mask" viewBox="0 0 24 24">
+      <path d="M4.2 8.6c0-1 .8-1.8 1.8-1.8h12c1 0 1.8.8 1.8 1.8v3.2c0 4-3.5 7.2-7.8 7.2S4.2 15.8 4.2 11.8V8.6Z" />
+      <circle cx="9.2" cy="11.2" r="1.1" fill="currentColor" stroke="none" />
+      <circle cx="14.8" cy="11.2" r="1.1" fill="currentColor" stroke="none" />
+      <path d="M10 15.4c1.2.7 2.8.7 4 0" />
+    </symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24">
+      <rect x="8.2" y="3.4" width="10.4" height="14.4" rx="2" transform="rotate(12 13.4 10.6)" />
+      <rect x="5.2" y="5.6" width="9.6" height="13.6" rx="2" />
+      <path d="M10 9.4v5" />
+      <path d="M8 11.9h4" />
+    </symbol>
+    <symbol id="i-dice" viewBox="0 0 24 24">
+      <rect x="4.2" y="4.2" width="15.6" height="15.6" rx="3.4" />
+      <circle cx="9" cy="9" r="1.15" fill="currentColor" stroke="none" />
+      <circle cx="15" cy="9" r="1.15" fill="currentColor" stroke="none" />
+      <circle cx="12" cy="12" r="1.15" fill="currentColor" stroke="none" />
+      <circle cx="9" cy="15" r="1.15" fill="currentColor" stroke="none" />
+      <circle cx="15" cy="15" r="1.15" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M12 20s-7.6-4.6-7.6-9.4A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.6 3C19.6 15.4 12 20 12 20Z" />
+    </symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24">
+      <path d="M12 2c1 4-2 5.5-2 8.5 0 1.6 1 2.6 2 2.6s2-1 2-2.6c0-1-.4-1.9-.4-1.9 2.4 1.4 4.4 4 4.4 7.1 0 3.6-2.7 6.3-6 6.3s-6-2.7-6-6.3c0-5 3-8.6 6-13.7Z" fill="currentColor" />
+    </symbol>
+    <symbol id="i-users-solid" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3.2" fill="currentColor" stroke="none" />
+      <path d="M3.6 18.6a5.6 5.6 0 0 1 10.8 0" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24">
+      <path d="M4 7h9M17 7h3M4 17h3M11 17h9" />
+      <circle cx="15" cy="7" r="2.2" />
+      <circle cx="9" cy="17" r="2.2" />
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 4.8v14.4M4.8 12h14.4" />
+    </symbol>
+  </svg>
+
+  <div id="connection-banner" class="banner hidden" role="status">连接断开，正在重连…</div>
+
+  <main id="app">
+    <!-- 首页 -->
+    <section id="screen-landing" class="screen">
+      <div class="brand">
+        <div class="logo">玩</div>
+        <h1>来玩吧</h1>
+        <p class="subtitle">局域网轰趴合集 · 扫码就玩</p>
+      </div>
+
+      <div id="landing-menu" class="card stack">
+        <button id="btn-show-create" class="btn primary">
+          <svg class="ic" aria-hidden="true"><use href="#i-play" /></svg>开一局
+        </button>
+        <button id="btn-resume-host" class="btn ghost hidden">
+          <svg class="ic" aria-hidden="true"><use href="#i-refresh" /></svg>恢复上次房间 <span id="resume-host-code"></span>
+        </button>
+      </div>
+
+      <div id="room-list-card" class="card stack">
+        <div class="card-title-row">
+          <h2>正在开的房间</h2>
+          <button id="btn-room-refresh" class="btn ghost small">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-refresh" /></svg>刷新
+          </button>
+        </div>
+        <div id="room-list-body" class="room-list">
+          <div class="empty">正在找房间…</div>
+        </div>
+        <div class="note">掉线或者退出页面，回这里点一下就能回到原来的房间，不用重新扫码。</div>
+        <button id="btn-manual-join" class="btn text">没有看到房间？手动输入房间号</button>
+      </div>
+
+      <div id="landing-scan" class="card stack hidden">
+        <div class="round-label">扫码进房</div>
+        <div class="note">这是一台局域网轰趴游戏。打开手机相机扫房主屏幕上的二维码就能进来，不用装东西。</div>
+        <button id="btn-goto-join" class="btn ghost">我是房主，去开局</button>
+      </div>
+
+      <div id="create-form" class="card stack hidden">
+        <div class="form-title">创建房间</div>
+        <label>你的昵称
+          <div class="name-suggest-row">
+            <button type="button" id="btn-create-dice" class="name-dice">随机一个名字</button>
+          </div>
+          <input id="create-name" maxlength="12" placeholder="输入昵称（1–12 字）" autocomplete="off">
+        </label>
+        <label class="checkline"><input id="create-join-as-player" type="checkbox" checked> 我也参与猜词（不勾就是只主持）</label>
+        <div class="row">
+          <button id="btn-create" class="btn primary">创建</button>
+          <button id="btn-cancel-create" class="btn outline">取消</button>
+        </div>
+      </div>
+
+      <div id="join-form" class="card stack hidden">
+        <div class="form-title">加入房间</div>
+        <div id="join-room-info" class="room-info hidden"></div>
+        <label>房间码
+          <input id="join-room" maxlength="4" placeholder="4 位房间码" autocomplete="off" class="uppercase">
+        </label>
+        <label>你的昵称
+          <div class="name-suggest-row">
+            <button type="button" id="btn-join-dice" class="name-dice">随机一个名字</button>
+          </div>
+          <input id="join-name" maxlength="12" placeholder="输入昵称（1–12 字）" autocomplete="off">
+        </label>
+        <div class="row">
+          <button id="btn-join" class="btn primary">加入</button>
+          <button id="btn-cancel-join" class="btn outline">取消</button>
+        </div>
+        <button id="btn-join-create" class="btn text">我是房主，去创建房间</button>
+      </div>
+
+      <p class="footnote">房主先开热点，再打开这个页面。其他人连上热点后扫二维码进来。</p>
+    </section>
+
+    <!-- 大厅 -->
+    <section id="screen-lobby" class="screen hidden">
+      <header class="topbar">
+        <div>
+          <div class="round-label">房间码</div>
+          <div class="room-code" id="lobby-room-code">----</div>
+        </div>
+        <div class="top-actions">
+          <button id="btn-lobby-wake" class="btn ghost small">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-sun" /></svg>保持常亮
+          </button>
+          <button id="btn-lobby-refresh" class="btn ghost small">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-refresh" /></svg>刷新
+          </button>
+        </div>
+      </header>
+
+      <!-- 游戏列表 -->
+      <div id="lobby-pane-games" class="pane hidden">
+        <div class="round-label">选一个玩</div>
+        <div id="game-list" class="game-list"></div>
+        <div class="note" id="game-list-note">房主选好后点开始；中途换游戏，所有人会一起换，不用重新扫码。</div>
+        <button id="btn-rules" class="btn ghost">看看这个游戏怎么玩</button>
+        <div id="game-settings" class="card hidden"></div>
+      </div>
+
+      <!-- 邀请 -->
+      <div id="lobby-pane-invite" class="pane">
+        <div id="lobby-host-qr" class="card qr-card hidden">
+          <div class="qr-head">
+            <div>
+              <div class="round-label">扫码加入</div>
+              <div class="small muted" id="lobby-qr-sub">先连你的热点，再扫码</div>
+            </div>
+            <button id="btn-lobby-qr-open" class="btn ghost small">
+              <svg class="ic sm" aria-hidden="true"><use href="#i-qr" /></svg>放大
+            </button>
+          </div>
+          <div class="qr-wrap">
+            <img id="lobby-qr-img" alt="房间二维码">
+            <div id="lobby-qr-placeholder" class="qr-placeholder hidden">先开热点，再选择地址</div>
+          </div>
+          <div id="lobby-join-url" class="join-url"></div>
+          <label class="small hotspot-only">热点地址
+            <select id="lobby-ip-select"></select>
+          </label>
+          <label class="small hotspot-only">或者手动填 IP
+            <input id="lobby-ip-manual" placeholder="192.168.x.x" inputmode="decimal" autocomplete="off">
+          </label>
+          <div id="lobby-ip-note" class="note hotspot-only"></div>
+          <details class="fold hotspot-only">
+            <summary>热点名称 / 密码（可选）</summary>
+            <div class="row">
+              <input id="lobby-wifi-name" placeholder="热点名称" maxlength="32" autocomplete="off">
+              <input id="lobby-wifi-pass" placeholder="热点密码" maxlength="32" autocomplete="off">
+            </div>
+          </details>
+        </div>
+
+        <div id="lobby-invite-hint" class="card hidden">
+          <div class="note">等房主开始。房主会把二维码投给大家扫。</div>
+        </div>
+      </div>
+
+      <!-- 玩家 -->
+      <div id="lobby-pane-players" class="pane hidden">
+        <div class="card">
+          <div class="card-title-row">
+            <h2>玩家</h2>
+            <span id="lobby-player-count" class="pill">0 / 10</span>
+          </div>
+          <div id="lobby-players" class="player-list"></div>
+          <div id="lobby-self-note" class="note"></div>
+        </div>
+        <div id="lobby-waiting-note" class="card hidden">
+          <div class="note">等房主开始。开始前可以先看看别人进了没。</div>
+        </div>
+      </div>
+
+      <div id="lobby-footer" class="lobby-footer hidden">
+        <button id="btn-start-game" class="btn primary big hidden">
+          <svg class="ic" aria-hidden="true"><use href="#i-play" /></svg>开始游戏
+        </button>
+        <nav id="lobby-tabbar" class="tabbar">
+          <button class="tab active" data-tab="games">
+            <svg class="ic" aria-hidden="true"><use href="#i-play" /></svg>游戏
+          </button>
+          <button class="tab" data-tab="players">
+            <svg class="ic" aria-hidden="true"><use href="#i-users" /></svg>玩家
+          </button>
+          <button class="tab" data-tab="invite">
+            <svg class="ic" aria-hidden="true"><use href="#i-qr" /></svg>邀请
+          </button>
+
+        </nav>
+      </div>
+
+      <p class="footnote">选好游戏、点「规则」讲一遍，再开始。中途换游戏所有人会一起切，不用重新扫码。</p>
+    </section>
+
+    <!-- 游戏 -->
+    <section id="screen-game" class="screen hidden">
+      <header class="topbar">
+        <div>
+          <div class="round-label" id="game-round-label">第 1 轮</div>
+          <div class="room-code small-code" id="game-room-code">----</div>
+        </div>
+        <div class="top-actions">
+          <button id="btn-game-rules" class="btn ghost small">规则</button>
+          <button id="btn-game-qr" class="btn ghost small hidden">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-qr" /></svg>邀请
+          </button>
+          <button id="btn-game-wake" class="btn ghost small hidden">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-sun" /></svg>保持常亮
+          </button>
+        </div>
+      </header>
+
+      <div id="host-offline-banner" class="banner warn inline hidden">房主暂时掉线，等他回来…</div>
+      <div id="game-status" class="game-status"></div>
+
+      <div id="own-card" class="own-card"></div>
+      <div id="waiting-banner" class="card waiting-card hidden"></div>
+
+      <div id="mask-controls" class="mask-controls hidden">
+        <button id="btn-reveal-all" class="btn ghost small">
+          <svg class="ic sm" aria-hidden="true"><use href="#i-eye" /></svg>全部显示
+        </button>
+        <span class="note">点卡片单独显示 / 隐藏</span>
+      </div>
+
+      <div id="others-grid" class="words-grid"></div>
+      <div id="round-summary" class="card hidden"></div>
+
+      <div id="turn-panel" class="turn-panel hidden">
+        <div class="turn-head">
+          <div id="turn-title" class="turn-title"></div>
+          <div id="timer" class="timer">--</div>
+        </div>
+        <div id="turn-hint" class="note"></div>
+        <div id="turn-input-row" class="turn-input-row hidden">
+          <input id="guess-input" maxlength="20" placeholder="输入你猜的词" autocomplete="off" enterkeyhint="send">
+          <button id="btn-guess" class="btn primary">
+            <svg class="ic" aria-hidden="true"><use href="#i-send" /></svg>提交
+          </button>
+        </div>
+        <div id="turn-actions" class="row hidden">
+          <button id="btn-skip" class="btn outline">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-next" /></svg>跳过本轮
+          </button>
+        </div>
+      </div>
+
+      <div id="host-controls" class="host-controls"></div>
+      <div id="final-ranking" class="card hidden"></div>
+
+      <p class="footnote">只能问“是 / 否”问题。猜对就换人，猜错 3 次也换人。</p>
+    </section>
+    <!-- 害你在心口难开 -->
+    <section id="screen-taboo" class="screen hidden">
+      <header class="topbar">
+        <div>
+          <div class="round-label">害你在心口难开</div>
+          <div class="room-code small-code" id="taboo-room-code">----</div>
+        </div>
+        <div class="top-actions">
+          <button id="btn-taboo-rules" class="btn ghost small">规则</button>
+          <button id="btn-taboo-qr" class="btn ghost small hidden">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-qr" /></svg>邀请
+          </button>
+        </div>
+      </header>
+
+      <div id="taboo-self" class="hero-card"></div>
+      <div id="taboo-tip" class="note"></div>
+      <div class="mask-controls">
+        <button id="btn-taboo-all" class="btn ghost small">
+          <svg class="ic sm" aria-hidden="true"><use href="#i-eye" /></svg>全部显示
+        </button>
+        <span class="note">点卡片单独查看，再点收起</span>
+      </div>
+      <div id="taboo-grid" class="taboo-grid"></div>
+      <div id="taboo-log" class="card hidden"></div>
+      <div id="taboo-final" class="final-card hidden"></div>
+      <div id="taboo-controls" class="host-controls"></div>
+      <p class="footnote">别人头上有不能做、不能说的事，想办法让他中招；你也可以点别人的卡举报他中招了。</p>
+    </section>
+
+    <!-- 水鱼 -->
+    <section id="screen-shuiyu" class="screen hidden">
+      <header class="topbar">
+        <div>
+          <div class="round-label">水鱼 · 第 <span id="sy-round">1</span> 局</div>
+          <div class="room-code small-code" id="sy-room-code">----</div>
+        </div>
+        <div class="top-actions">
+          <button id="btn-sy-rules" class="btn ghost small">规则</button>
+          <button id="btn-sy-qr" class="btn ghost small hidden">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-qr" /></svg>邀请
+          </button>
+        </div>
+      </header>
+
+      <div id="sy-banker" class="phase-bar"></div>
+      <div id="sy-pick" class="card hidden"></div>
+      <div id="sy-table" class="card hidden"></div>
+      <div id="sy-tip" class="note"></div>
+      <div id="sy-hand-wrap" class="hand-wrap">
+        <div class="hand-label">我的牌 · 按住拖动可以换位置</div>
+        <div id="sy-hand" class="hand"></div>
+      </div>
+      <div id="sy-final" class="final-card hidden"></div>
+      <div id="sy-grid" class="sy-grid"></div>
+      <div id="sy-controls" class="host-controls"></div>
+      <p class="footnote">牌只发到各自手机上，比大小、喝酒都在线下进行。</p>
+    </section>
+
+    <!-- 大话骰 -->
+    <section id="screen-zjh" class="screen hidden">
+      <header class="topbar">
+        <div>
+          <div class="round-label">炸金花 · 第 <span id="zjh-round">1</span> 局</div>
+          <div class="room-code small-code" id="zjh-room-code">----</div>
+        </div>
+        <div class="top-actions">
+          <button id="btn-zjh-rules" class="btn ghost small">规则</button>
+          <button id="btn-zjh-qr" class="btn ghost small hidden">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-qr" /></svg>邀请
+          </button>
+        </div>
+      </header>
+
+      <div id="zjh-phase" class="phase-bar"></div>
+      <div id="zjh-self" class="word-tile"></div>
+      <div id="zjh-table" class="card hidden"></div>
+      <div id="zjh-controls" class="host-controls"></div>
+      <p class="footnote">每人三张牌，只有自己看得到；房主摊牌后自动比大小。</p>
+    </section>
+
+    <section id="screen-dice" class="screen hidden">
+      <header class="topbar">
+        <div>
+          <div class="round-label">大话骰 · 第 <span id="dice-round">1</span> 局</div>
+          <div class="room-code small-code" id="dice-room-code">----</div>
+        </div>
+        <div class="top-actions">
+          <button id="btn-dice-sound" class="btn ghost small" aria-label="声音开关">🔊</button>
+          <button id="btn-dice-rules" class="btn ghost small">规则</button>
+          <button id="btn-dice-qr" class="btn ghost small hidden">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-qr" /></svg>邀请
+          </button>
+        </div>
+      </header>
+
+      <div id="dice-phase" class="phase-bar"></div>
+      <div id="dice-self" class="word-tile"></div>
+      <div id="dice-actions" class="card hidden"></div>
+      <div id="dice-reveal" class="card hidden"></div>
+      <div id="dice-history" class="card hidden"></div>
+      <div id="dice-controls" class="host-controls"></div>
+      <p class="footnote">只有你自己能看到自己的点数，怀疑就开。</p>
+    </section>
+
+    <!-- 谁是卧底 -->
+    <section id="screen-undercover" class="screen hidden">
+      <header class="topbar">
+        <div>
+          <div class="round-label">谁是卧底 · 第 <span id="uc-round">1</span> 轮</div>
+          <div class="room-code small-code" id="uc-room-code">----</div>
+        </div>
+        <div class="top-actions">
+          <button id="btn-uc-rules" class="btn ghost small">规则</button>
+          <button id="btn-uc-qr" class="btn ghost small hidden">
+            <svg class="ic sm" aria-hidden="true"><use href="#i-qr" /></svg>邀请
+          </button>
+        </div>
+      </header>
+
+      <div id="uc-phase" class="phase-bar"></div>
+      <div id="uc-self" class="hero-card"></div>
+      <div id="uc-speaker" class="card hidden"></div>
+      <div id="uc-grid" class="uc-grid"></div>
+      <div id="uc-result" class="card hidden"></div>
+      <div id="uc-final" class="final-card hidden"></div>
+      <div id="uc-controls" class="host-controls"></div>
+      <p class="footnote">平民拿同一个词，卧底拿相近的词。轮流用一句话描述，然后投票找出卧底。</p>
+    </section>
+  </main>
+
+  <div id="qr-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <button id="btn-qr-close" class="btn ghost small modal-close">
+        <svg class="ic sm" aria-hidden="true"><use href="#i-x" /></svg>关闭
+      </button>
+      <div class="round-label">扫码加入</div>
+      <div class="qr-wrap big-qr">
+        <img id="modal-qr-img" alt="房间二维码">
+        <div id="modal-qr-placeholder" class="qr-placeholder hidden">先开热点，再选择地址</div>
+      </div>
+      <div id="modal-join-url" class="join-url"></div>
+      <div id="modal-room-code" class="room-code"></div>
+      <div class="small muted">先连热点再扫码。微信拦截的话，选“在浏览器打开”。</div>
+    </div>
+  </div>
+
+  <div id="rules-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card rules-card">
+      <button id="btn-rules-close" class="btn ghost small modal-close">
+        <svg class="ic sm" aria-hidden="true"><use href="#i-x" /></svg>关闭
+      </button>
+      <div id="rules-kicker" class="round-label"></div>
+      <h2 id="rules-heading">玩法</h2>
+      <ul id="rules-list" class="rules-list"></ul>
+    </div>
+  </div>
+
+  <div id="dialog" class="dialog hidden">
+    <div class="dialog-backdrop"></div>
+    <div class="dialog-sheet" role="dialog" aria-modal="true">
+      <div class="dialog-grip"></div>
+      <div class="dialog-title" id="dialog-title">提示</div>
+      <div class="dialog-text" id="dialog-text"></div>
+      <input id="dialog-input" class="dialog-input hidden" maxlength="12" autocomplete="off" placeholder="输入名字">
+      <div class="dialog-actions" id="dialog-actions"></div>
+    </div>
+  </div>
+
+  <div id="card-stage" class="stage hidden">
+    <div class="stage-inner">
+      <div class="stage-kicker" id="stage-kicker">举牌</div>
+      <div class="stage-word" id="stage-word">词</div>
+      <div class="stage-hint" id="stage-hint">点任意位置关闭</div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
